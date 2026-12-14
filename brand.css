@@ -1,0 +1,39 @@
+/* UniMate Neo-Brutalist visual identity */
+:root{font-family:Vazirmatn,Tahoma,sans-serif;color:#f5f1ff;background:#090812;--p:#8b5cf6;--ink:#f5f1ff;--muted:#a49ab8;--line:#292338;--panel:#151221;--soft:#24183a;--shadow:0 18px 50px rgba(0,0,0,.28)}
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at 82% -10%,rgba(113,45,220,.22),transparent 34%),radial-gradient(ellipse at 5% 65%,rgba(60,30,120,.13),transparent 30%),#090812;color:#f5f1ff}
+.sidebar{background:rgba(15,12,25,.96);border-left:1px solid #292338;box-shadow:12px 0 45px #0003}
+.brand{padding-bottom:30px}.brand b{font-size:21px;letter-spacing:-.8px}.brand small{color:#a99bbb}
+.mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#b15cff,#6424d8 70%,#321064);box-shadow:0 0 0 1px #d8b5ff44,0 8px 26px #792cff66;color:white}
+.profile{background:linear-gradient(120deg,#211633,#151120);border:1px solid #392751}
+.avatar{background:linear-gradient(145deg,#bd5bff,#6b36d6);color:white}
+.nav button{color:#a69bb8;border:1px solid transparent;transition:.2s}
+.nav button span{font-size:19px}
+.nav button.active,.nav button:hover{background:linear-gradient(100deg,#382052,#21172f);color:#d8b8ff;border-color:#7340a4;box-shadow:inset -3px 0 #b76cff}
+.side-note{background:linear-gradient(135deg,#291640,#171020);border:1px solid #55316e}.side-note b{color:#e5c9ff}.side-note p{color:#b3a4c3}
+.version{color:#716780}
+.main{background:transparent}.top{background:rgba(12,10,20,.84);border-color:#292338;backdrop-filter:blur(18px)}
+.crumb{color:#a79bb8}.crumb b{color:#f5f1ff}.date{background:#211a30;color:#d7c3f3;border:1px solid #3c2a53}
+.wrap{max-width:1450px}
+.eyebrow{color:#c38bff;letter-spacing:.3px}.welcome h1,.heading h1{color:#fff;letter-spacing:-.8px}
+.welcome p,.heading p{color:#a99eb9}
+.primary{background:linear-gradient(110deg,#a855f7,#6d28d9);color:white;border:1px solid #c18aff;box-shadow:0 8px 24px #7c3aed55;transition:transform .2s,box-shadow .2s}
+.primary:hover{transform:translateY(-2px);box-shadow:0 12px 30px #8b5cf677}
+.secondary{background:#271a39;color:#d8baff;border:1px solid #54346f}
+.stat,.panel,.card{background:linear-gradient(145deg,rgba(28,23,42,.98),rgba(17,14,27,.98));border:1px solid #332943;box-shadow:0 18px 42px #0003;position:relative;overflow:hidden}
+.stat:after,.card:after{content:"";position:absolute;inset:0 auto auto 0;width:70px;height:2px;background:linear-gradient(90deg,#c084fc,transparent)}
+.stat{padding:18px}.stat strong{color:#fff}.stat small{color:#a99db8}
+.ico{background:#302044;color:#d7aaff}.ico.green{background:#143b32;color:#71e2b7}.ico.orange{background:#402b1b;color:#ffc078}.ico.blue{background:#192e4b;color:#8fc7ff}
+.panel-head h2{color:#f4edff}.link{color:#c08aff}
+.row{background:#171322;border:1px solid #30263d}.row-main b{color:#f4edff}.row-main small,.due{color:#a99db8}.row.done b{color:#81768f}
+.lesson{background:#21182e;border:1px solid #39264d}.lesson time{color:#d0a2ff}.lesson i{background:linear-gradient(#d58bff,#6c32c7)}
+.empty{color:#a99db8}.empty span{color:#bd82ff}
+.card h3{color:#fff}.card p{color:#aaa0b8}.meta{border-color:#332943;color:#b2a4c2}.pill{background:#39234f;color:#e0bdff;border:1px solid #68408b}
+.filter{background:#171322;border-color:#332943;color:#b3a7c2}.filter.active{background:#39234f;border-color:#9158c4;color:#eddaff}
+.week{background:#151221;border-color:#332943}.week th{background:#21192e;color:#c5b4d9}.week td,.week th{border-color:#332943;color:#b7a9c7}.slot{background:#38234e;color:#edcfff;border:1px solid #67418a}
+.backdrop{background:#05030bd9;backdrop-filter:blur(9px)}.modal{background:#171322;border:1px solid #49345f;color:#f5f1ff;box-shadow:0 25px 80px #0009}.modal-head h2{color:#fff}.close{background:#30223f;color:#e9d8ff}
+.field label{color:#c7b9d5}.field input,.field select{background:#100d19;border:1px solid #3b2d4b;color:#fff}.field input:focus,.field select:focus{border-color:#b46aff;box-shadow:0 0 0 3px #a855f722}
+.toast{background:#3a2154;border:1px solid #8954b5;color:#fff}
+.mobile-nav{background:rgba(15,12,25,.94);border-color:#332943;backdrop-filter:blur(18px)}.mobile-nav button{color:#8f829f}.mobile-nav button.active{color:#d4a0ff}
+@media(max-width:720px){.top{background:rgba(12,10,20,.93)}.stat{padding:12px 9px}.stat:after{width:40px}.welcome h1,.heading h1{font-size:21px}.mobile-nav{box-shadow:0 -12px 30px #0005}}
+@media(prefers-reduced-motion:no-preference){.stat,.panel,.card{animation:rise-in .45s both}.stat:nth-child(2){animation-delay:.04s}.stat:nth-child(3){animation-delay:.08s}.stat:nth-child(4){animation-delay:.12s}@keyframes rise-in{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}}
