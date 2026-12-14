@@ -13,6 +13,6 @@
     }
   ],
   "vars": {
-    "ALLOWED_ORIGIN": "https://YOUR-UNIMATE-FRONTEND-DOMAIN"
+    "ALLOWED_ORIGIN": "https://unimate.aqapwrsydarmyn8.workers.dev"
   }
 }
