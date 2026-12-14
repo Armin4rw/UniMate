@@ -1,41 +1,23 @@
-/* UniMate Neo-Brutalist visual identity */
-:root{font-family:Vazirmatn,Tahoma,sans-serif;color:#f5f1ff;background:#090812;--p:#8b5cf6;--ink:#f5f1ff;--muted:#a49ab8;--line:#292338;--panel:#151221;--soft:#24183a;--shadow:0 18px 50px rgba(0,0,0,.28)}
-*{box-sizing:border-box}
-body{background:radial-gradient(ellipse at 82% -10%,rgba(113,45,220,.22),transparent 34%),radial-gradient(ellipse at 5% 65%,rgba(60,30,120,.13),transparent 30%),#090812;color:#f5f1ff}
-.sidebar{background:rgba(15,12,25,.96);border-left:1px solid #292338;box-shadow:12px 0 45px #0003}
-.brand{padding-bottom:30px}.brand b{font-size:21px;letter-spacing:-.8px}.brand small{color:#a99bbb}
-.mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#b15cff,#6424d8 70%,#321064);box-shadow:0 0 0 1px #d8b5ff44,0 8px 26px #792cff66;color:white}
-.profile{background:linear-gradient(120deg,#211633,#151120);border:1px solid #392751}
-.avatar{background:linear-gradient(145deg,#bd5bff,#6b36d6);color:white}
-.nav button{color:#a69bb8;border:1px solid transparent;transition:.2s}
-.nav button span{font-size:19px}
-.nav button.active,.nav button:hover{background:linear-gradient(100deg,#382052,#21172f);color:#d8b8ff;border-color:#7340a4;box-shadow:inset -3px 0 #b76cff}
-.side-note{background:linear-gradient(135deg,#291640,#171020);border:1px solid #55316e}.side-note b{color:#e5c9ff}.side-note p{color:#b3a4c3}
-.version{color:#716780}
-.main{background:transparent}.top{background:rgba(12,10,20,.84);border-color:#292338;backdrop-filter:blur(18px)}
-.crumb{color:#a79bb8}.crumb b{color:#f5f1ff}.date{background:#211a30;color:#d7c3f3;border:1px solid #3c2a53}
-.wrap{max-width:1450px}
-.eyebrow{color:#c38bff;letter-spacing:.3px}.welcome h1,.heading h1{color:#fff;letter-spacing:-.8px}
-.welcome p,.heading p{color:#a99eb9}
-.primary{background:linear-gradient(110deg,#a855f7,#6d28d9);color:white;border:1px solid #c18aff;box-shadow:0 8px 24px #7c3aed55;transition:transform .2s,box-shadow .2s}
-.primary:hover{transform:translateY(-2px);box-shadow:0 12px 30px #8b5cf677}
-.secondary{background:#271a39;color:#d8baff;border:1px solid #54346f}
-.stat,.panel,.card{background:linear-gradient(145deg,rgba(28,23,42,.98),rgba(17,14,27,.98));border:1px solid #332943;box-shadow:0 18px 42px #0003;position:relative;overflow:hidden}
-.stat:after,.card:after{content:"";position:absolute;inset:0 auto auto 0;width:70px;height:2px;background:linear-gradient(90deg,#c084fc,transparent)}
-.stat{padding:18px}.stat strong{color:#fff}.stat small{color:#a99db8}
-.ico{background:#302044;color:#d7aaff}.ico.green{background:#143b32;color:#71e2b7}.ico.orange{background:#402b1b;color:#ffc078}.ico.blue{background:#192e4b;color:#8fc7ff}
-.panel-head h2{color:#f4edff}.link{color:#c08aff}
-.row{background:#171322;border:1px solid #30263d}.row-main b{color:#f4edff}.row-main small,.due{color:#a99db8}.row.done b{color:#81768f}
-.lesson{background:#21182e;border:1px solid #39264d}.lesson time{color:#d0a2ff}.lesson i{background:linear-gradient(#d58bff,#6c32c7)}
-.empty{color:#a99db8}.empty span{color:#bd82ff}
-.card h3{color:#fff}.card p{color:#aaa0b8}.meta{border-color:#332943;color:#b2a4c2}.pill{background:#39234f;color:#e0bdff;border:1px solid #68408b}
-.filter{background:#171322;border-color:#332943;color:#b3a7c2}.filter.active{background:#39234f;border-color:#9158c4;color:#eddaff}
-.week{background:#151221;border-color:#332943}.week th{background:#21192e;color:#c5b4d9}.week td,.week th{border-color:#332943;color:#b7a9c7}.slot{background:#38234e;color:#edcfff;border:1px solid #67418a}
-.backdrop{background:#05030bd9;backdrop-filter:blur(9px)}.modal{background:#171322;border:1px solid #49345f;color:#f5f1ff;box-shadow:0 25px 80px #0009}.modal-head h2{color:#fff}.close{background:#30223f;color:#e9d8ff}
-.field label{color:#c7b9d5}.field input,.field select{background:#100d19;border:1px solid #3b2d4b;color:#fff}.field input:focus,.field select:focus{border-color:#b46aff;box-shadow:0 0 0 3px #a855f722}
-.toast{background:#3a2154;border:1px solid #8954b5;color:#fff}
-.mobile-nav{background:rgba(15,12,25,.94);border-color:#332943;backdrop-filter:blur(18px)}.mobile-nav button{color:#8f829f}.mobile-nav button.active{color:#d4a0ff}
-@media(max-width:720px){.top{background:rgba(12,10,20,.93)}.stat{padding:12px 9px}.stat:after{width:40px}.welcome h1,.heading h1{font-size:21px}.mobile-nav{box-shadow:0 -12px 30px #0005}}
-@media(prefers-reduced-motion:no-preference){.stat,.panel,.card{animation:rise-in .45s both}.stat:nth-child(2){animation-delay:.04s}.stat:nth-child(3){animation-delay:.08s}.stat:nth-child(4){animation-delay:.12s}@keyframes rise-in{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}}
-
-.mark svg{display:block;width:100%;height:100%;padding:5px;overflow:visible}
+/* Paper Parade: an editorial student planner */
+:root{font-family:Vazirmatn,Tahoma,sans-serif;color:#202438;background:#f3eddf;--p:#3155d9;--ink:#202438;--muted:#777568;--line:#d7d0c1;--panel:#fffdf6;--soft:#e8edff;--shadow:5px 6px 0 rgba(32,36,56,.10)}
+*{box-sizing:border-box}body{background:#f3eddf;background-image:radial-gradient(#c9c0ae .65px,transparent .65px);background-size:17px 17px;color:#202438}
+.sidebar{background:#202438;color:#fffdf6;border:0;width:258px;padding:27px 19px;box-shadow:8px 0 0 #e7dfcf}.brand{padding:0 6px 29px;gap:12px}.brand b{font-size:22px;color:#fffdf6}.brand small{color:#b9b8c2}.mark{width:47px;height:47px;border-radius:13px;background:#f4ca56;color:#202438;box-shadow:3px 3px 0 #ef654d;transform:rotate(-5deg)}.mark svg{display:block;width:100%;height:100%;padding:5px}
+.profile{background:#2b3046;border:1px dashed #73778c;border-radius:5px;padding:12px;margin-bottom:24px}.profile b{color:#fffdf6}.profile small{color:#c3c1ca}.avatar{border-radius:50%;background:#ef654d;color:#fffdf6}
+.nav{gap:8px}.nav button{color:#c6c4ce;border:0;border-radius:5px;padding:12px 11px;font-size:12px}.nav button.active,.nav button:hover{background:#f4ca56;color:#202438;font-weight:800;box-shadow:4px 4px 0 #ef654d}
+.side-note{background:#f4ca56;color:#202438;border:2px solid #202438;border-radius:4px;transform:rotate(-1deg);padding:14px;box-shadow:4px 4px 0 #ef654d}.side-note b{color:#202438}.side-note p{color:#41445a}.version{color:#aaa8b5}
+.main{margin-right:258px}.top{height:70px;padding:0 38px;background:#f9f5ea;border-bottom:2px solid #202438;backdrop-filter:none}.crumb{color:#777568}.crumb b{color:#202438}.date{background:#f4ca56;border:1.5px solid #202438;border-radius:3px;color:#202438;font-weight:700;transform:rotate(-1deg)}
+.wrap{max-width:1450px;padding:34px 38px 65px}.welcome{position:relative;isolation:isolate;min-height:190px;background:#3155d9;color:white;border:2px solid #202438;border-radius:5px;padding:27px 30px;margin-bottom:25px;align-items:center;overflow:hidden;box-shadow:7px 7px 0 #202438}.welcome:before{content:"";position:absolute;z-index:-1;width:240px;height:240px;border:34px solid #f4ca56;border-radius:50%;left:8%;top:-115px}.welcome:after{content:"UNI / MATE  •  STUDY CLUB";position:absolute;left:28px;bottom:17px;font-size:10px;font-weight:900;letter-spacing:2px;color:#dce4ff;direction:ltr}.welcome .eyebrow{color:#f4ca56}.welcome h1{font-size:clamp(22px,3vw,34px);color:#fffdf6;max-width:620px;line-height:1.7}.welcome p{color:#e0e6ff}.welcome .primary{background:#f4ca56;color:#202438;border:2px solid #202438;box-shadow:4px 4px 0 #ef654d}
+.eyebrow{color:#3155d9;font-weight:900}.heading h1{font-size:30px;letter-spacing:-1px}.welcome p,.heading p{color:#777568}
+.primary{background:#ef654d;color:#fffdf6;border:2px solid #202438;border-radius:4px;box-shadow:4px 4px 0 #202438;font-weight:800;transition:transform .15s,box-shadow .15s}.primary:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #202438}.secondary{background:#f4ca56;color:#202438;border:1.5px solid #202438;border-radius:4px;font-weight:800}
+.stats{gap:15px;margin-bottom:22px}.stat,.panel,.card{background:#fffdf6;border:1.5px solid #202438;border-radius:4px;box-shadow:4px 4px 0 rgba(32,36,56,.14);overflow:hidden}.stat{padding:16px;gap:13px;min-height:88px}.stat:nth-child(2){background:#fff2e8}.stat:nth-child(3){background:#e9edff}.stat:nth-child(4){background:#fff5c9}.stat strong{font-size:26px;color:#202438}.stat small{color:#777568;font-weight:600}
+.ico{width:42px;height:42px;border-radius:4px;background:#e5eaff;color:#3155d9;font-size:20px}.ico.green{background:#dff1e7;color:#267b55}.ico.orange{background:#ffe2d5;color:#c34a34}.ico.blue{background:#dce5ff;color:#3155d9}
+.grid{gap:19px}.panel{padding:19px;margin-bottom:19px}.panel-head h2{font-size:15px;font-weight:900;color:#202438}.link{color:#3155d9;font-weight:800}.row{background:#fffdf6;border:1px solid #e3ddcf;border-radius:3px;padding:12px}.row-main b{color:#202438}.row-main small,.due{color:#777568}.row input{accent-color:#3155d9}.row.done b{color:#aaa}
+.lesson{background:#f5f0e5;border-radius:3px;border-right:4px solid #ef654d;padding:11px}.lesson:nth-child(2n){border-right-color:#3155d9}.lesson time{color:#3155d9;font-weight:900}.lesson i{background:#202438;width:2px}.empty{color:#777568}.empty span{color:#ef654d}
+.cards{gap:17px}.card{padding:19px;transition:transform .15s}.card:nth-child(4n+2){background:#fff2e8}.card:nth-child(4n+3){background:#e9edff}.card:nth-child(4n){background:#fff5c9}.card:hover{transform:translateY(-3px) rotate(-.4deg)}.card h3{color:#202438;font-size:15px}.card p{color:#777568}.meta{border-color:#d7d0c1;color:#777568}.pill{background:#f4ca56;color:#202438;border:1.5px solid #202438;border-radius:3px;font-weight:800}
+.filters{gap:9px}.filter{background:#fffdf6;border:1.5px solid #202438;border-radius:3px;color:#777568;font-weight:700}.filter.active{background:#3155d9;border-color:#202438;color:white;box-shadow:3px 3px 0 #ef654d}
+.week{background:#fffdf6;border:1.5px solid #202438;border-radius:4px;box-shadow:5px 5px 0 rgba(32,36,56,.12)}table{min-width:650px}th,td{border-color:#e1dbcf;color:#202438}th{background:#f4ca56;color:#202438;font-weight:900}.slot{background:#e8edff;border:1px solid #3155d9;border-radius:3px;color:#243f9f;font-weight:800}.slot small{color:#596db3}
+.backdrop{background:rgba(32,36,56,.62);backdrop-filter:blur(4px)}.modal{background:#fffdf6;border:2px solid #202438;border-radius:5px;box-shadow:7px 7px 0 #ef654d;color:#202438}.modal-head h2{color:#202438}.close{background:#f4ca56;border:1.5px solid #202438;border-radius:3px;color:#202438}.field label{color:#4c4a43;font-weight:800}.field input,.field select{background:#fff;border:1.5px solid #202438;border-radius:3px;color:#202438}.field input:focus,.field select:focus{border-color:#3155d9;box-shadow:3px 3px 0 #f4ca56}
+.toast{background:#202438;border:1px solid #f4ca56;border-radius:3px;color:white}.mobile-nav{background:#202438;border-top:2px solid #f4ca56}.mobile-nav button{color:#c6c4ce}.mobile-nav button.active{color:#f4ca56}
+@media(max-width:1050px){.sidebar{width:225px}.main{margin-right:225px}.wrap{padding:25px}}
+@media(max-width:720px){body{background-size:14px 14px}.main{margin:0;padding-bottom:78px}.top{height:61px;padding:0 15px;background:#f9f5ea}.mobile-brand{color:#202438}.mobile-brand .mark{width:35px;height:35px}.wrap{padding:20px 14px 32px}.welcome{min-height:220px;padding:23px 18px;align-items:flex-start;justify-content:center;gap:14px}.welcome:before{width:150px;height:150px;border-width:20px;left:-28px;top:-68px}.welcome:after{left:15px;bottom:12px;font-size:8px}.welcome h1{font-size:23px}.welcome .primary{width:100%;margin-top:4px}.stats{gap:10px}.stat{padding:11px 9px;gap:8px;min-height:75px}.stat strong{font-size:22px}.stat small{font-size:9px}.ico{width:34px;height:34px;font-size:16px}.grid{grid-template-columns:1fr;gap:0}.panel{padding:14px;margin-bottom:14px}.cards{grid-template-columns:1fr}.heading h1{font-size:25px}.mobile-nav{padding:8px 4px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -5px 0 #202438}.mobile-nav button{min-width:48px}.toast{bottom:85px}}
+@media(prefers-reduced-motion:no-preference){.stat,.panel,.card{animation:paper-in .35s both}.stat:nth-child(2){animation-delay:.04s}.stat:nth-child(3){animation-delay:.08s}.stat:nth-child(4){animation-delay:.12s}@keyframes paper-in{from{opacity:0;transform:translateY(8px) rotate(-.5deg)}to{opacity:1;transform:translateY(0) rotate(0)}}}
