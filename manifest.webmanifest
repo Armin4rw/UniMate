@@ -1,13 +1,20 @@
 {
-  "name":"UniMate | همراه دانشجویی",
-  "short_name":"UniMate",
-  "description":"مدیریت برنامه هفتگی، تکالیف و امتحانات دانشجویی",
-  "lang":"fa",
-  "dir":"rtl",
-  "start_url":"./",
-  "scope":"./",
-  "display":"standalone",
-  "background_color":"#f7f7fc",
-  "theme_color":"#6d5ce8",
-  "icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+  "name": "UniMate | همراه دانشجویی",
+  "short_name": "UniMate",
+  "description": "مدیریت برنامه هفتگی، تکالیف و امتحانات دانشجویی",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090812",
+  "theme_color": "#0b0814",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }
