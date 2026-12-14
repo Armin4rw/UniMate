@@ -60,6 +60,32 @@ function normalize(tasks, classes, exams) {
     exams: exams.map(x => ({id:x.id,title:x.title,course:x.course,date:x.exam_date,time:x.exam_time}))
   };
 }
+async function migrateLocalDataIfNeeded() {
+  let local;
+  try { local = JSON.parse(localStorage.getItem(KEY) || "null"); } catch { local = null; }
+  if (!local) return;
+  const [remoteTasks, remoteClasses, remoteExams] = await Promise.all([
+    request("/api/tasks"), request("/api/classes"), request("/api/exams")
+  ]);
+  const hasRemote = (remoteTasks.items || []).length + (remoteClasses.items || []).length + (remoteExams.items || []).length > 0;
+  if (hasRemote) return;
+  for (const item of (local.tasks || [])) {
+    await request("/api/tasks", {method:"POST", body:JSON.stringify({
+      title:item.title, course:item.course || "", due_date:item.due || "", is_done:!!item.done
+    })});
+  }
+  for (const item of (local.classes || [])) {
+    await request("/api/classes", {method:"POST", body:JSON.stringify({
+      name:item.name, teacher:item.teacher || "", day:item.day || "",
+      start_time:item.start || "", end_time:item.end || "", room:item.room || ""
+    })});
+  }
+  for (const item of (local.exams || [])) {
+    await request("/api/exams", {method:"POST", body:JSON.stringify({
+      title:item.title, course:item.course || "", exam_date:item.date || "", exam_time:item.time || ""
+    })});
+  }
+}
 async function refreshData() {
   const [tasks, classes, exams] = await Promise.all([
     request("/api/tasks"), request("/api/classes"), request("/api/exams")
@@ -88,6 +114,7 @@ async function submitAuth(event) {
       method:"POST", body:JSON.stringify(payload)
     });
     localStorage.setItem(TOKEN_KEY, result.token);
+    await migrateLocalDataIfNeeded();
     await refreshData();
   } catch (e) {
     error.textContent = e.message;
