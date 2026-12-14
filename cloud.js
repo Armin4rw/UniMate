@@ -10,13 +10,13 @@ let busy = false;
 
 const style = document.createElement("style");
 style.textContent = `
-#unimate-auth{position:fixed;inset:0;z-index:9999;background:radial-gradient(ellipse at 80% 0%,#55228b66,transparent 42%),#090812;display:grid;place-items:center;padding:18px;font-family:Vazirmatn,Tahoma,sans-serif;color:#f5f1ff}
-#unimate-auth .auth-card{width:min(100%,420px);background:linear-gradient(145deg,#1d172b,#110e1b);border:1px solid #49345f;border-radius:26px;padding:28px;box-shadow:0 25px 70px #0009;position:relative;overflow:hidden}
-#unimate-auth h1{font-size:23px;margin:0 0 7px}#unimate-auth p{font-size:12px;color:#b3a4c4;line-height:1.9;margin:0 0 20px}
+#unimate-auth{position:fixed;inset:0;z-index:9999;background-color:#f3eddf;background-image:radial-gradient(#c9c0ae .65px,transparent .65px);background-size:17px 17px;display:grid;place-items:center;padding:18px;font-family:Vazirmatn,Tahoma,sans-serif;color:#202438}
+#unimate-auth .auth-card{width:min(100%,420px);background:#fffdf6;border:2px solid #202438;border-radius:5px;padding:28px;box-shadow:7px 7px 0 #ef654d;position:relative;overflow:hidden}
+#unimate-auth h1{font-size:23px;margin:0 0 7px}#unimate-auth p{font-size:12px;color:#777568;line-height:1.9;margin:0 0 20px}
 #unimate-auth label{display:block;font-size:11px;margin:12px 0 6px}
-#unimate-auth input{width:100%;box-sizing:border-box;border:1px solid #49345f;border-radius:12px;padding:13px;background:#100d19;color:#fff;font:inherit;font-size:13px;outline:none}
-#unimate-auth button{width:100%;border:0;border-radius:11px;padding:12px;margin-top:14px;background:linear-gradient(110deg,#a855f7,#6d28d9);color:white;border:1px solid #c18aff;box-shadow:0 8px 24px #7c3aed55;font:inherit;font-weight:700;cursor:pointer}
-#unimate-auth .switch{background:transparent;color:#d0a2ff;margin-top:5px}
+#unimate-auth input{width:100%;box-sizing:border-box;border:1.5px solid #202438;border-radius:3px;padding:13px;background:#fff;color:#202438;font:inherit;font-size:13px;outline:none}
+#unimate-auth button{width:100%;border:0;border-radius:11px;padding:12px;margin-top:14px;background:#ef654d;color:white;border:2px solid #202438;box-shadow:4px 4px 0 #202438;font:inherit;font-weight:700;cursor:pointer}
+#unimate-auth .switch{background:transparent;color:#3155d9;margin-top:5px}
 #unimate-auth .error{color:#ff8f9c;font-size:11px;min-height:20px;margin-top:10px}
 `;
 document.head.appendChild(style);
@@ -29,7 +29,7 @@ function authScreen() {
     document.body.appendChild(root);
   }
   root.innerHTML = `<section class="auth-card" dir="rtl">
-    <div style="display:flex;align-items:center;gap:10px;margin-bottom:18px"><span style="width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,#b15cff,#6424d8);color:white;display:grid;place-items:center;font-size:21px;font-weight:900;box-shadow:0 0 24px #8b5cf666"><svg viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><path d="M8 28 50 8l42 20-42 20z" fill="#ead7ff"/><path d="M22 39v31c16 12 40 12 56 0V39L50 56z" fill="#8b5cf6"/><path d="M92 28v35" stroke="#ead7ff" stroke-width="4" stroke-linecap="round"/></svg></span><b style="font-size:19px">UniMate</b></div>
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:18px"><span style="width:46px;height:46px;border-radius:15px;background:#f4ca56;color:#202438;display:grid;place-items:center;font-size:21px;font-weight:900;box-shadow:0 0 24px #8b5cf666"><svg viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><path d="M8 28 50 8l42 20-42 20z" fill="#ead7ff"/><path d="M22 39v31c16 12 40 12 56 0V39L50 56z" fill="#8b5cf6"/><path d="M92 28v35" stroke="#ead7ff" stroke-width="4" stroke-linecap="round"/></svg></span><b style="font-size:19px">UniMate</b></div>
     <h1>${mode === "login" ? "ورود به حساب" : "ساخت حساب کاربری"}</h1>
     <p>برای نگهداری و همگام‌سازی برنامه‌هایت، وارد حساب UniMate شو.</p>
     <form id="unimate-auth-form">
